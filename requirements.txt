@@ -1,0 +1,2 @@
+# PC Cleaner uses only the Python standard library.
+# No third-party packages required.

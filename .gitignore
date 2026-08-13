@@ -1,0 +1,9 @@
+# build artifacts
+build/
+dist/
+*.exe
+*.log
+
+# python
+__pycache__/
+*.pyc
